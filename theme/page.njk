@@ -1,7 +1,7 @@
 {#- The theme. To swap it, replace this file and theme/assets/. Used here:
     content, title, description, page.url, site (site.json), and the pageTitle and sections filters.
-    On the home page, "## " headings become the sections and lead the menu.
-    The links in site.json are in the menu of every page. -#}
+    On the home page, "## " headings become the sections.
+    The menu is the same on every page: the links in site.json, in that order. -#}
 {%- set isHome = page.url == "/" -%}
 {%- set heading = title | pageTitle(content) -%}
 {%- set home = content | sections -%}
@@ -19,11 +19,6 @@
     <header>
       <a href="/">{{ site.title }}</a>
       <nav>
-        {%- if isHome %}
-        {%- for section in home.items %}
-        <a href="#{{ section.id }}">{{ section.title | safe }}</a>
-        {%- endfor %}
-        {%- endif %}
         {%- for link in site.links %}
         <a href="{{ link.url }}">{{ link.label }}</a>
         {%- endfor %}
