@@ -1,8 +1,6 @@
 {
   "title": "Rachael Sage",
   "url": "https://rachsage.com",
-  "footer": "Content by Rachael Sage. © 2020.",
-  "links": [
-    { "label": "Blog", "url": "https://sageinthewild.substack.com/" }
-  ]
+  "footer": "",
+  "links": [{ "label": "Blog", "url": "https://sageinthewild.substack.com/" }]
 }
