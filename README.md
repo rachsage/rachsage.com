@@ -6,10 +6,6 @@ The website is one page, written in markdown. Edit it, commit, push, and GitHub 
 edit content/index.md  →  commit and push in Xcode  →  GitHub builds the site  →  rachsage.com
 ```
 
-## Before launch
-
-The site shows only "Coming soon..." for now. The rest of this guide describes the site after launch.
-
 ## Update the site
 
 ### 1. Get the latest version
@@ -31,6 +27,7 @@ The whole page is in `content/index.md`.
 
 - Put pictures in `content/images/`. Use lowercase file names without spaces.
 - Leave the lines between the two `---` at the top of the file as they are.
+- `content/cay-stories.md` is a separate page at <https://rachsage.com/cay-stories>. It is not in the menu.
 - The footer text and the extra menu links, such as Blog, are in `site.json`.
 
 ### 3. Commit and push
