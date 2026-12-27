@@ -22,7 +22,7 @@ The whole page is in `content/index.md`. Press Cmd+Shift+V to see a preview of t
 
 | To get | Write |
 | --- | --- |
-| A section, which also appears in the menu | `## Podcasts` |
+| A section | `## Podcasts` |
 | A smaller heading | `### 2021` |
 | A list item | `- First item` |
 | A link | `[text to click](https://example.com)` |
@@ -31,7 +31,7 @@ The whole page is in `content/index.md`. Press Cmd+Shift+V to see a preview of t
 
 - Put pictures in `content/images/`. Use lowercase file names without spaces.
 - Leave the lines between the two `---` at the top of the file as they are.
-- The footer text and the extra menu links, such as Blog, are in `site.json`.
+- The footer text and the menu are in `site.json`. The menu shows only the entries under `links`, in that order. To link to a section, use its heading in lowercase with hyphens: `/#podcasts` goes to `## Podcasts`. If you rename a heading, update its link.
 
 ### 3. Commit and push
 
@@ -70,7 +70,7 @@ Press Control-C to stop. `npm run build` builds the site once, into `_site/`. Th
 | Path | What it is |
 | --- | --- |
 | `content/` | The text and pictures |
-| `site.json` | Site title, address, footer and extra menu links |
+| `site.json` | Site title, address, footer and menu links |
 | `theme/` | The page template and CSS |
 | `build.mjs` | Turns `content/` and `theme/` into HTML, using [Eleventy](https://www.11ty.dev) |
 | `.github/workflows/publish.yml` | Builds and publishes to GitHub Pages on every push to `main` |
