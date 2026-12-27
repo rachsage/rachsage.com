@@ -1,7 +1,8 @@
 {#- The theme. To swap it, replace this file and theme/assets/. Used here:
     content, title, description, page.url, site (site.json), and the pageTitle and sections filters.
     On the home page, "## " headings become the sections.
-    The menu is the same on every page: the links in site.json, in that order. -#}
+    The menu is the same on every page: the links in site.json, in that order.
+    The site title shows only in the browser tab. "favicon" in site.json is optional. -#}
 {%- set isHome = page.url == "/" -%}
 {%- set heading = title | pageTitle(content) -%}
 {%- set home = content | sections -%}
@@ -13,11 +14,11 @@
     <title>{% if not isHome and heading %}{{ heading | safe }} — {% endif %}{{ site.title }}</title>
     {% if description %}<meta name="description" content="{{ description }}">{% endif %}
     <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+    {% if site.favicon %}<link rel="icon" href="{{ site.favicon }}">{% endif %}
     <link rel="stylesheet" href="/assets/style.css">
   </head>
   <body>
     <header>
-      <a href="/">{{ site.title }}</a>
       <nav>
         {%- for link in site.links %}
         <a href="{{ link.url }}">{{ link.label }}</a>
