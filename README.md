@@ -3,7 +3,7 @@
 The website is one page, written in markdown. Edit it, commit, push, and GitHub publishes it to <https://rachsage.com>.
 
 ```
-edit content/index.md  →  commit and push in Xcode  →  GitHub builds the site  →  rachsage.com
+edit content/index.md  →  commit and push in VS Code  →  GitHub builds the site  →  rachsage.com
 ```
 
 ## Before launch
@@ -14,11 +14,11 @@ The site shows only "Coming soon..." for now. The rest of this guide describes t
 
 ### 1. Get the latest version
 
-Open this folder in Xcode and choose **Integrate > Pull**. This brings in anything changed from another computer, so do it before you start editing.
+Open this folder in VS Code with **File > Open Folder**. Click the **Source Control** icon on the left, then choose **... > Pull**. This brings in anything changed from another computer, so do it before you start editing.
 
 ### 2. Edit
 
-The whole page is in `content/index.md`.
+The whole page is in `content/index.md`. Press Cmd+Shift+V to see a preview of the text.
 
 | To get | Write |
 | --- | --- |
@@ -37,10 +37,11 @@ The whole page is in `content/index.md`.
 
 A commit saves a snapshot of your changes on your Mac. A push sends it to GitHub, which publishes it.
 
-1. Save your files, then choose **Integrate > Commit**.
-2. Look over the changes, then click **Stage All**.
-3. Write a short message about what changed, such as "Add 2027 articles".
-4. Choose **Commit and Push** from the Commit button's menu, then click **Push**. The branch should be `main`.
+1. Save your files, then open **Source Control**.
+2. Check that the status bar at the bottom left says `main`.
+3. Click each file under **Changes** to look over what you changed, then click **+** next to **Changes** to include everything.
+4. Write a short message about what changed, such as "Add 2027 articles".
+5. Open the arrow beside **Commit** and choose **Commit & Push**. If you clicked **Commit** instead, click **Sync Changes** to push.
 
 ### 4. Check it
 
@@ -55,7 +56,7 @@ Change the text back, then commit and push again. Older versions of every file a
 
 ## Preview on your own computer (optional)
 
-This needs [Node.js](https://nodejs.org) 24, the version GitHub builds with. In Terminal, in this folder:
+This needs [Node.js](https://nodejs.org) 24, the version GitHub builds with. In VS Code, choose **Terminal > New Terminal** and run:
 
 ```sh
 npm ci       # once, and again when package-lock.json changes
