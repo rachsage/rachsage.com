@@ -1,0 +1,11 @@
+{
+  "name": "rachsage.com",
+  "private": true,
+  "scripts": {
+    "start": "node build.mjs --serve",
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.2.0"
+  }
+}

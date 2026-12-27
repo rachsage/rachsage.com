@@ -1,0 +1,50 @@
+{#- The theme. To swap it, replace this file and theme/assets/. Used here:
+    content, title, description, page.url, site (site.json), and the pageTitle and sections filters.
+    The home page is one page: its "## " headings become the sections and the menu. -#}
+{%- set isHome = page.url == "/" -%}
+{%- set heading = title | pageTitle(content) -%}
+{%- set home = content | sections -%}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if not isHome and heading %}{{ heading | safe }} — {% endif %}{{ site.title }}</title>
+    {% if description %}<meta name="description" content="{{ description }}">{% endif %}
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+    <link rel="stylesheet" href="/assets/style.css">
+  </head>
+  <body>
+    <header>
+      <a href="/">{{ site.title }}</a>
+      {%- if isHome %}
+      <nav>
+        {%- for section in home.items %}
+        <a href="#{{ section.id }}">{{ section.title | safe }}</a>
+        {%- endfor %}
+        {%- for link in site.links %}
+        <a href="{{ link.url }}">{{ link.label }}</a>
+        {%- endfor %}
+      </nav>
+      {%- endif %}
+    </header>
+    <main>
+      {%- if isHome %}
+      <div class="intro">
+{{ home.intro | safe }}
+      </div>
+      {%- for section in home.items %}
+      <section id="{{ section.id }}">
+        <h2>{{ section.title | safe }}</h2>
+{{ section.html | safe }}
+      </section>
+      {%- endfor %}
+      {%- else %}
+{{ content | safe }}
+      {%- endif %}
+    </main>
+    {%- if isHome %}
+    <footer>{{ site.footer }}</footer>
+    {%- endif %}
+  </body>
+</html>

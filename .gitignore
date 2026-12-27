@@ -1,0 +1,4 @@
+# Reinstalled or rebuilt by npm, or macOS clutter
+node_modules/
+_site/
+.DS_Store
