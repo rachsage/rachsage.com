@@ -3,7 +3,7 @@ source: https://www.rachsage.com/
 capture: 20240506013050
 ---
 
-# Writer. Creator. People Person.
+# Writer. Poet. Artist. Collaborator.
 
 ![a typewriter covered in plants](images/photo-shelby-miller-via-unsplash-ffec78.jpg)
 

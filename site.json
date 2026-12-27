@@ -3,6 +3,8 @@
   "url": "https://rachsage.com",
   "footer": "Content by Rachael Sage. © 2020.",
   "links": [
+    { "label": "Projects", "url": "/projects" },
+    { "label": "About", "url": "/about" },
     { "label": "Blog", "url": "https://sageinthewild.substack.com/" }
   ]
 }
