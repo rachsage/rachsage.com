@@ -2,7 +2,7 @@
 //   npm start       local site with live reload (node build.mjs --serve)
 //   npm run build   one-off build (node build.mjs)
 import { spawnSync } from "node:child_process";
-import { readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { HtmlBasePlugin, InputPathToUrlTransformPlugin } from "@11ty/eleventy";
 
@@ -25,6 +25,27 @@ export default function (config) {
   config.addPlugin(HtmlBasePlugin); // applies PATH_PREFIX
 
   config.addPassthroughCopy("content/images");
+
+  // Site Editor saves a picture in several widths, "photo-672w.jpg" and "photo-1344w.jpg".
+  // A page names one of them; this lists the others too, and the browser picks the best fit.
+  config.amendLibrary("md", (md) => {
+    const sizes = "(min-width: 45rem) 42rem, calc(100vw - 3rem)"; // how wide style.css shows a picture
+    const image = md.renderer.rules.image;
+    md.renderer.rules.image = (tokens, i, ...rest) => {
+      const [, folder, name, type] = tokens[i].attrGet("src").match(/^((?:\.\.\/)*images\/)([^/]+)-\d+w(\.\w+)$/) ?? [];
+      const files = name && existsSync("content/images") ? readdirSync("content/images") : [];
+      const widths = files
+        .filter((file) => file.startsWith(`${name}-`) && file.endsWith(`w${type}`))
+        .map((file) => file.slice(name.length + 1, -type.length - 1))
+        .filter((width) => /^\d+$/.test(width))
+        .sort((a, b) => a - b);
+      if (widths.length > 1) {
+        tokens[i].attrSet("srcset", widths.map((w) => `${folder}${name}-${w}w${type} ${w}w`).join(", "));
+        tokens[i].attrSet("sizes", sizes);
+      }
+      return image(tokens, i, ...rest);
+    };
+  });
   config.addPassthroughCopy({ "theme/assets": "assets" });
 
   // A page's title: "title" in its front matter, else its first heading.
