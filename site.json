@@ -3,12 +3,6 @@
   "url": "https://rachsage.com",
   "footer": "Content by Rachael Sage. © 2027.",
   "links": [
-    { "label": "Works", "url": "/#works" },
-    { "label": "Articles", "url": "/#articles" },
-    { "label": "Podcasts", "url": "/#podcasts" },
-    { "label": "Creative", "url": "/#creative" },
-    { "label": "Other", "url": "/#other" },
-    { "label": "Contact", "url": "/#contact" },
     { "label": "Projects", "url": "/projects" },
     { "label": "About", "url": "/about" },
     { "label": "Blog", "url": "https://sageinthewild.substack.com/" }
