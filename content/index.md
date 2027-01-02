@@ -3,7 +3,7 @@ source: https://www.rachsage.com/
 capture: 20240506013050
 ---
 
-# Writer. Poet. Artist. Collaborator.
+# Writer. Poet. Artist. People Person.
 
 ![a typewriter covered in plants](images/photo-shelby-miller-via-unsplash-ffec78.jpg)
 
@@ -11,40 +11,45 @@ capture: 20240506013050
 
 **BANANA SMOOTHIE REPUBLIC: A Play in One Act**
 
-- WINNER: 1st Prize, Seattle Colleges, League for Innovation, 2019
-- WINNER: 2nd Prize, Nationals, League for Innovation, 2019
-- Published: [League for Innovation's 33rd National Student Literary Competition Anthology, "Metamorphosis."](https://www.kirkwood.edu/pdf/uploaded/1477/metamorphosis.pdf) 2019.
+- WINNER, Seattle: League for Innovation Student Literary Competition, 2019
+- RUNNER UP, National: League for Innovation Student Literary Competition, 2019
+- Published: ["Metamorphosis."](https://www.kirkwood.edu/pdf/uploaded/1477/metamorphosis.pdf) 2019
+
 
 ## Articles
 
-Published in The Daily of The University of Washington
+Written for and published by The Daily of The University of Washington
 
-### 2021
+#### Arts & Culture
+- "Meet the Curators of the Henry: The four visionary women making waves in Seattle's contemporary art scene" ([FEATURE](https://www.dailyuw.com/article/meet-the-curators-of-the-henry-20210601); [SPECIAL EDITION](https://www.dailyuw.com/article/meet-the-curators-of-the-henry-20210826)), 2021.
 
-- SPECIAL EDITION: “Welcome 2021”: [Meet the Curators of the Henry](https://www.dailyuw.com/article/meet-the-curators-of-the-henry-20210826)
-- FEATURE: [Meet the Curators of the Henry: The four visionary women making waves in Seattle’s contemporary art scene](https://www.dailyuw.com/article/meet-the-curators-of-the-henry-20210601)
-- [The UW's trailblazing women studies program turns 50](https://www.dailyuw.com/article/the-uw-s-trailblazing-women-studies-program-turns-50-20210412)
+- Event Series: "Re/Frame" at Seattle’s Henry Art Gallery, 2020
+	- [Eclectic trios confront the past in the Henry's 'The Art of the Triptych'](https://www.dailyuw.com/article/eclectic-trios-from-the-henry-s-collection-confront-the-past-in-the-art-of-the-triptych-20200526)
+	- ['Order and Chaos' collide in the Henry's latest Re/Frame event](https://www.dailyuw.com/article/order-and-chaos-collide-in-the-henry-s-latest-re-frame-event-20200728)
 
-### 2020
+	- [The Henry takes on storytelling with 'Once upon a picture'](https://www.dailyuw.com/article/once-upon-a-picture-the-henry-takes-on-storytelling-20200928)
 
-#### Interviews
+	- [Empty spaces haunt the Henry in ‘Abandoned’](https://www.dailyuw.com/article/empty-spaces-haunt-the-henry-in-abandoned-20201026)
 
-- [What will we make of this time: Artist Nikki McClure discusses new book from home](https://www.dailyuw.com/article/what-will-we-make-of-this-time-artist-nikki-mcclure-discusses-new-book-from-home-after-u-book-store-event-canceled-20200421)
-- [ASUW President Kelty Pierce reflects on a tumultuous four years](https://www.dailyuw.com/article/asuw-president-reflects-on-a-tumultuous-four-years-20200607)
-- [Theater isn’t dead — it’s improvising! The Undergraduate Theater Society ensures the show goes on](https://www.dailyuw.com/article/theater-isn-t-dead-it-s-improvising-20201130)
+	- [The Henry reads between the lines (of art) in ‘Still Motion’](https://www.dailyuw.com/article/from-cartoons-to-contemporary-art-the-henry-reads-between-the-lines-with-still-motion-20201123)
 
-#### Events at Seattle’s Henry Art Gallery
+- [What will we make of this time: An interview with beloved Olympia artist Nikki McClure](https://www.dailyuw.com/article/what-will-we-make-of-this-time-artist-nikki-mcclure-discusses-new-book-from-home-after-u-book-store-event-canceled-20200421), 2020.
 
-- [Eclectic trios from the Henry's collection confront the past in 'The Art of the Triptych'](https://www.dailyuw.com/article/eclectic-trios-from-the-henry-s-collection-confront-the-past-in-the-art-of-the-triptych-20200526)
-- [Order and chaos collide in the Henry's latest Re/Frame event](https://www.dailyuw.com/article/order-and-chaos-collide-in-the-henry-s-latest-re-frame-event-20200728)
-- [Once upon a picture: the Henry takes on storytelling](https://www.dailyuw.com/article/once-upon-a-picture-the-henry-takes-on-storytelling-20200928)
-- [Empty spaces haunt the Henry in ‘Abandoned’](https://www.dailyuw.com/article/empty-spaces-haunt-the-henry-in-abandoned-20201026)
-- [From cartoons to contemporary art, the Henry reads between the lines with ‘Still Motion’](https://www.dailyuw.com/article/from-cartoons-to-contemporary-art-the-henry-reads-between-the-lines-with-still-motion-20201123)
+#### Student Life
+- [The UW's trailblazing women studies program turns 50](https://www.dailyuw.com/article/the-uw-s-trailblazing-women-studies-program-turns-50-20210412), 2021.
+
+- [Theater isn’t dead — it’s improvising! The Undergraduate Theater Society ensures the show goes on](https://www.dailyuw.com/article/theater-isn-t-dead-it-s-improvising-20201130), 2020.
+
+- [ASUW President reflects on a tumultuous four years](https://www.dailyuw.com/article/asuw-president-reflects-on-a-tumultuous-four-years-20200607), 2020.
+
+
 
 #### Reviews & Picks
 
 - ['The Astonishing Color of After,' by Emily X.R. Pan: A colorful journey through the mystical nature of grief](https://www.dailyuw.com/article/the-astonishing-color-of-after-by-emily-x-r-pan-20200313)
+
 - [Staff Picks: What We’re Listening To](https://www.dailyuw.com/article/staff-picks-7-20-7-26-20200723)
+
 - [Staff Picks: What We’re Watching](https://www.dailyuw.com/article/staff-picks-7-13-7-19-20200716)
 
 ## Podcasts
